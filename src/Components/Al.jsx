@@ -92,7 +92,7 @@ const Al = () => {
             <img
               src="/why-sb-top-banner.png"
               alt="Sourcebae Hiring"
-              className="w-full max-w-[720px] h-auto"
+              className="w-full max-w-[720] h-auto"
             />
           </div>
 

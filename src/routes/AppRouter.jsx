@@ -35,6 +35,7 @@ import GetHired from '../pages/GetHired'
 import Login from '../Components/Login'
 import ExploreExpertTalent from '../pages/ExploreExpertTalent'
 import AboutUs from '../pages/Aboutus'
+import Aboutus from '../pages/Aboutus'
 
 
 

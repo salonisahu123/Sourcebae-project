@@ -26,7 +26,7 @@ const ATS = () => {
 
           <p className="text-gray-600 text-lg tracking-wider leading-relaxed font-FontABC">
             The AI recruiter integrates seamlessly into your existing workflow,
-            learning from your company’s open roles and syncing data directly
+            learning from your company's open roles and syncing data directly
             to your ATS.
           </p>
 
