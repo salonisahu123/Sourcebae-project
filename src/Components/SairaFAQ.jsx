@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { FiChevronDown, FiChevronUp } from "react-icons/fi";
 
 const SairaFAQ = () => {
-
   const faqs = [
     {
       question: "What does Saira do?",
@@ -48,69 +47,59 @@ const SairaFAQ = () => {
   };
 
   return (
-    <section className="flex flex-col items-center bg-white px-4 py-20">
-
-      <div className="w-[960px] max-w-full">
+    <section className="w-full bg-white py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 flex justify-center">
+      <div className="w-full max-w-5xl">
 
         {/* Heading */}
         <div className="text-center">
-          <h1 className="text-[30px] md:text-[42px] lg:text-[52px] font-semibold text-[#111]">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#111]">
             Frequently asked questions
           </h1>
 
-          <p className="mt-3 text-neutral-600 text-sm md:text-base">
+          <p className="mt-4 text-sm sm:text-base lg:text-lg text-neutral-600 max-w-2xl mx-auto">
             Explore how Saira automates interviews and delivers
             data-driven candidate reports.
           </p>
         </div>
 
         {/* FAQ */}
-        <div className="mt-10 space-y-4">
-          
-
+        <div className="mt-8 sm:mt-10 space-y-4">
           {faqs.map((faq, index) => (
-
             <div
               key={index}
               onClick={() => toggleFAQ(index)}
-              className={`cursor-pointer rounded-xl border p-5 transition-all
-              ${
+              className={`cursor-pointer rounded-xl border p-4 sm:p-5 lg:p-6 transition-all duration-300 ${
                 openIndex === index
-                  ? "border-violet-600"
+                  ? "border-violet-600 shadow-sm"
                   : "border-neutral-200"
               }`}
             >
-
               {/* Question */}
-              <div className="flex justify-between items-start gap-6">
-
-                <h3 className="font-bold text-[16px] md:text-lg">
+              <div className="flex justify-between items-start gap-4">
+                <h3 className="font-semibold text-base sm:text-lg lg:text-xl leading-7">
                   {faq.question}
                 </h3>
 
-                {openIndex === index ? (
-                  <FiChevronUp size={20} />
-                ) : (
-                  <FiChevronDown size={20} />
-                )}
-
+                <div className="flex-shrink-0 mt-1">
+                  {openIndex === index ? (
+                    <FiChevronUp size={22} />
+                  ) : (
+                    <FiChevronDown size={22} />
+                  )}
+                </div>
               </div>
 
               {/* Answer */}
               {openIndex === index && (
-                <p className="mt-3 text-neutral-600 text-sm md:text-base leading-6">
+                <p className="mt-4 text-sm sm:text-base leading-7 text-neutral-600">
                   {faq.answer}
                 </p>
               )}
-
             </div>
-
           ))}
-
         </div>
 
       </div>
-
     </section>
   );
 };

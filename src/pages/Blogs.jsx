@@ -17,7 +17,7 @@ const Blogs = () => {
       <BlogGrid/>
       <SliderBlog/>
       <CTASection/>
-        <BlogFooter/>
+      <BlogFooter/>
     </div>
   )
 }

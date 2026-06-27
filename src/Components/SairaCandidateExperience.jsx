@@ -1,45 +1,41 @@
 import React from "react";
 
 const SairaCandidateExperience = () => {
-
   const features = [
     {
       title: "Tailored questions",
-      desc: "Questions are tailored to your skills and experience."
+      desc: "Questions are tailored to your skills and experience.",
     },
     {
       title: "Consistent & fair evaluations",
-      desc: "Every candidate is evaluated using the same clear criteria."
+      desc: "Every candidate is evaluated using the same clear criteria.",
     },
     {
       title: "Natural and enjoyable format",
-      desc: "Conversational interviews that feel natural and less stressful."
+      desc: "Conversational interviews that feel natural and less stressful.",
     },
     {
       title: "Flexible scheduling",
-      desc: "Interview anytime, anywhere, without scheduling back and forth."
-    }
+      desc: "Interview anytime, anywhere, without scheduling back and forth.",
+    },
   ];
 
   return (
-    <div className="w-full py-20 px-6">
-
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    <section className="w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6 md:px-10 lg:px-20">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
         {/* Left Content */}
         <div>
-
-          <h2 className="pb-6 text-center md:text-left text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight">
+          <h2 className="text-center lg:text-left font-semibold leading-tight text-3xl sm:text-4xl md:text-5xl mb-8">
             A better interview experience for candidates
           </h2>
 
-          <div className="space-y-8">
-
+          <div className="space-y-6 sm:space-y-8">
             {features.map((item, index) => (
               <div key={index} className="flex gap-4 items-start">
-
+                
                 {/* Icon */}
-                <div className="bg-blue-700 p-2 rounded-full flex items-center justify-center">
+                <div className="bg-blue-700 rounded-full p-2 flex-shrink-0">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="20"
@@ -57,33 +53,31 @@ const SairaCandidateExperience = () => {
 
                 {/* Text */}
                 <div>
-                  <h3 className="font-semibold text-lg">
+                  <h3 className="text-lg sm:text-xl font-semibold">
                     {item.title}
                   </h3>
-                  <p className="text-gray-600 text-sm">
+
+                  <p className="text-gray-600 text-sm sm:text-base leading-relaxed mt-1">
                     {item.desc}
                   </p>
                 </div>
 
               </div>
             ))}
-
           </div>
-
         </div>
 
         {/* Right Image */}
-        <div className="relative w-full aspect-square">
+        <div className="flex justify-center">
           <img
             src="https://media.homans.ai/production/images/image/webp/1749036650833.webp"
             alt="Saira Candidate Interview"
-            className="w-full h-full object-cover rounded-xl"
+            className="w-full max-w-xl lg:max-w-full h-auto object-cover rounded-2xl shadow-lg"
           />
         </div>
 
       </div>
-
-    </div>
+    </section>
   );
 };
 

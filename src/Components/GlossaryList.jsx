@@ -1,5 +1,5 @@
 import React from "react";
-
+import { Link } from "react-router-dom";
 const glossaryData = [
   {
     title: "Buyout Clause",
@@ -35,19 +35,21 @@ const glossaryData = [
 
 const GlossaryList = () => {
   return (
-    <div className="w-full px-4 md:px-[30px] lg:px-[80px]">
+    <div className="w-full px-4 md:px-[30px] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="flex flex-col gap-4 rounded-[16px] border border-gray-200 bg-[#F9F9FB] p-5">
 
-        {glossaryData.map((item, index) => (
+        {glossaryData.map((item, title) => (
           <a
-            key={index}
+            key={item.title}
             href={item.link}
-            className="flex flex-col gap-3 rounded-[12px] border border-gray-200 bg-white p-5 transition-shadow hover:shadow-md md:flex-row"
-          >
-            
+            className="flex flex-col
+            md:flex-row gap-4 rounded-xl border border-gray-200
+            bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        
             {/* Letter Box */}
             <div className="flex items-center justify-center">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-green-200 text-lg font-semibold md:h-[50px] md:w-[50px] md:text-[25px]">
+              <div className="flex h-12 w-12 sm:h-14 sm:w-14
+                items-center justify-center rounded-lg bg-green-200 text-lg sm:text-2xl font-semibold">
                 {item.title.charAt(0)}
               </div>
             </div>
@@ -57,8 +59,8 @@ const GlossaryList = () => {
               <h2 className="text-[16px] font-semibold text-[#120A2C] md:text-[20px]">
                 {item.title}
               </h2>
-              <p className="mt-1 text-[14px] text-[#4D4761] md:text-[16px] md:leading-[24px]">
-                {item.description}
+              <p className="line-clamp-2 text-sm text-gray-600">
+                  {item.description}
               </p>
             </div>
           </a>

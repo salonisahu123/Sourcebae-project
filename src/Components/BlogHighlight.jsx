@@ -69,33 +69,72 @@ const BlogHighlight = () => {
       {/* BLOG GRID */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {posts.map((post, index) => (
+          // <div
+          //   key={index}
+          //   className="group rounded-xl overflow-hidden shadow-md hover:shadow-xl transition"
+          // >
+          //   {/* IMAGE */}
+          //   <div className="overflow-hidden">
+          //     <img
+          //       src={post.image}
+          //       alt={post.title}
+          //       className="w-full h-[220px] object-cover group-hover:scale-105 transition duration-300"
+          //     />
+          //   </div>
+
+          //   {/* CONTENT */}
+          //   <div className="p-5 flex flex-col gap-3">
+          //     <h3 className="text-lg font-semibold text-gray-900 leading-snug hover:text-violet-600 transition">
+          //       {post.title}
+          //     </h3>
+
+          //     {/* META */}
+          //     <div className="text-sm text-gray-500 flex gap-3">
+          //       <span>{post.author}</span>
+          //       <span>•</span>
+          //       <span>{post.date}</span>
+          //     </div>
+          //   </div>
+          // </div>
           <div
-            key={index}
-            className="group rounded-xl overflow-hidden shadow-md hover:shadow-xl transition"
-          >
-            {/* IMAGE */}
-            <div className="overflow-hidden">
-              <img
-                src={post.image}
-                alt={post.title}
-                className="w-full h-[220px] object-cover group-hover:scale-105 transition duration-300"
-              />
-            </div>
+  key={index}
+  className="group overflow-hidden rounded-2xl bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+>
+  {/* Image */}
+  <div className="relative overflow-hidden">
+    <img
+      src={post.image}
+      alt={post.title}
+className="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105"    />
 
-            {/* CONTENT */}
-            <div className="p-5 flex flex-col gap-3">
-              <h3 className="text-lg font-semibold text-gray-900 leading-snug hover:text-violet-600 transition">
-                {post.title}
-              </h3>
+    {/* Category */}
+    <span className="absolute top-4 left-4 rounded-full bg-black/70 px-3 py-1 text-xs font-medium text-white">
+      {post.category}
+    </span>
+  </div>
 
-              {/* META */}
-              <div className="text-sm text-gray-500 flex gap-3">
-                <span>{post.author}</span>
-                <span>•</span>
-                <span>{post.date}</span>
-              </div>
-            </div>
-          </div>
+  {/* Content */}
+  <div className="flex flex-col gap-4 p-5">
+    <h3 className="text-lg font-semibold leading-snug text-gray-900 transition-colors duration-300 group-hover:text-violet-600">
+      {post.title}
+    </h3>
+
+    {/* Meta */}
+    <div className="flex items-center gap-2 text-sm text-gray-500">
+      <span>{post.author}</span>
+      <span>•</span>
+      <span>{post.date}</span>
+    </div>
+
+    {/* Read More */}
+    <a
+      href={post.link}
+      className="mt-2 w-fit font-medium text-violet-600 transition hover:text-violet-800 hover:underline"
+    >
+      Read More →
+    </a>
+  </div>
+</div>
         ))}
       </div>
     </section>

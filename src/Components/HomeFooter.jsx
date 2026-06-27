@@ -32,12 +32,11 @@ const HomeFooter = () => {
   return (
     <footer className="w-full bg-white">
       {/* MAIN FOOTER */}
-      <div className="px-4 sm:px-8 md:px-14 lg:px-20 pt-10">
-        {/* Top Section */}
-        <div className="py-14 flex flex-col lg:flex-row gap-12">
-          
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 pt-10">
+      {/* Top Section */}
+      <div className="py-12 lg:py-14 flex flex-col lg:flex-row gap-10 lg:gap-12">          
           {/* Left Logo & Social */}
-          <div className="w-full lg:w-[30%]">
+          <div className="w-full lg:w-[28%]">
             <img
               className="w-40 sm:w-48 lg:w-56"
               src="/Sourcebae-logo.png"
@@ -72,8 +71,7 @@ const HomeFooter = () => {
           </div>
 
           {/* Right Links */}
-          <div className="w-full lg:w-[70%] grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8">
-            
+        <div className="w-full lg:w-[72%] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">            
             <div className="leading-8 sm:leading-9">
               <h1 className="text-lg sm:text-xl font-semibold mb-3 sm:mb-4">
                 Talent
@@ -132,17 +130,17 @@ const HomeFooter = () => {
       </div>
 
      {/* Bottom Section */}
-      <div className=" border-t-2 border-gray-200 mt-12  w-full py-6 px-40  text-black  mx-auto">
-        <div className="  flex flex-col md:flex-row justify-between items-center ">
-        <p className="text-xl" >© 2025 Homans. All rights reserved.</p>
+<div className="border-t-2 border-gray-200 mt-12 w-full py-6 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 text-black">
+<div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">      
+    <p className="text-xl" >© 2025 Sourcebae. All rights reserved.</p>
 
-        <div className="flex gap-6 mt-3 md:mt-0 text-xl">
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 mt-3 md:mt-0 text-sm sm:text-base lg:text-lg text-center">
           <a href="/terms-and-condition">
-          <p className="cursor-pointer hover:text-black">Terms & conditions</p>
+          <p className="cursor-pointer hover:text-black text-sm sm:text-base lg:text-lg text-center md:text-left">Terms & conditions</p>
           </a>
-          <a href="privacy-policy">
+          <a href="/privacy-policy">
 
-          <p className="cursor-pointer hover:text-black">Privacy policy</p>
+          <p className="cursor-pointer hover:text-black text-sm sm:text-base lg:text-lg text-center md:text-left">Privacy policy</p>
           </a>
         </div>
         </div>

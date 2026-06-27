@@ -12,7 +12,6 @@ import WySourcebae from '../pages/WySourcebae'
 import HomansAI from '../Components/HomansAI'
 import HAIHomepage from '../Components/HAIHomepage'
 import BookADemoHAI from '../Components/BookADemoHAI'
-// import Aboutus from '../pages/Aboutus'
 import AIHome from '../pages/AIHome'
 import AISaira from '../pages/AISaira'
 import AIPricing from '../pages/AIPricing'
@@ -36,6 +35,7 @@ import Login from '../Components/Login'
 import ExploreExpertTalent from '../pages/ExploreExpertTalent'
 import AboutUs from '../pages/Aboutus'
 import Aboutus from '../pages/Aboutus'
+import GlossaryList from '../Components/GlossaryList'
 
 
 
@@ -73,7 +73,9 @@ const AppRouter = () => {
                   <Route path='/watch-demo' element={<WatchDemo/>}/>
                   <Route path='/blog' element={<Blog/>}/>
                   <Route path='/glossary' element={<Glossary/>} />
+                  <Route path='/glossary/buyout-clause' element={<GlossaryList/>} />
 
+     
 
 
 
@@ -88,7 +90,7 @@ const AppRouter = () => {
               {/* call-with-sourcebae?month=2026-03 */}
       <Route path='/telent' element={<Telent/>}/>
       <Route path='/dashboard/jobs' element={<BrowserRemoteJobs/>}/>
-      <Route path='/register' element={<GetHired/>}/>
+      {/* <Route path='/register' element={<GetHired/>}/> */}
 
 
 

@@ -1,18 +1,19 @@
-import React from 'react';
-import WhatMarkSairaVideoCard from './WhatMarkSairaVideoCard';
+import React from "react";
+import WhatMarkSairaVideoCard from "./WhatMarkSairaVideoCard";
 
 const WhatMakesSairaDifferent = () => {
   return (
-    <div className="w-full px-4 md:px-10 lg:px-16 py-12 flex flex-col items-center">
-      
+    <section className="w-full px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20 py-12 sm:py-16 lg:py-20 flex flex-col items-center">
+
       {/* Heading */}
-      <div className="flex flex-col items-center mb-10 max-w-4xl">
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-ivy-presto-headline font-semibold text-center mb-4">
+      <div className="w-full max-w-5xl flex flex-col items-center mb-10 lg:mb-14">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-ivy-presto-headline font-semibold text-center leading-tight mb-4">
           What makes Saira different
         </h1>
-        <p className="text-center text-sm md:text-lg text-gray-600 tracking-tight">
-          Saira manages the entire interview process — from screening, interviewing to <br />
-          scoring — so your team doesn’t have to
+
+        <p className="text-center text-sm sm:text-base md:text-lg lg:text-xl text-gray-600 leading-relaxed max-w-4xl">
+          Saira manages the entire interview process — from screening,
+          interviewing to scoring — so your team doesn’t have to.
         </p>
       </div>
 
@@ -21,7 +22,7 @@ const WhatMakesSairaDifferent = () => {
         <WhatMarkSairaVideoCard />
       </div>
 
-    </div>
+    </section>
   );
 };
 

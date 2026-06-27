@@ -2,64 +2,55 @@ import React from "react";
 import { FaCirclePlay } from "react-icons/fa6";
 
 const CompaniesAreTalkingcard = () => {
-
   const cartDetails = [
     { id: 1, image: "/2.png", image2: "/4.png" },
     { id: 2, image: "/1.png", image2: "/5.png" },
-    { id: 3, image: "/3.png", image2: "/6.png" }
+    { id: 3, image: "/3.png", image2: "/6.png" },
   ];
 
   return (
-    <div className="w-full flex flex-col py-8 px-4">
-
+    <section className="w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20">
+      
       {/* Heading */}
-      <div className="w-full bg-white text-center py-4">
-        <h1 className="text-xl sm:text-3xl md:text-5xl font-semibold font-ivy-presto-headline1">
+      <div className="w-full text-center mb-10 sm:mb-12">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-3xl xl:text-6xl font-semibold font-ivy-presto-headline1 leading-tight">
           See what other companies are talking
         </h1>
       </div>
 
       {/* Cards */}
-      <div
-        className="
-          max-w-6xl
-          mx-auto
-          grid
-          grid-cols-1
-          sm:grid-cols-2
-          lg:grid-cols-3
-          gap-4
-          mt-8
-        "
-      >
+      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {cartDetails.map((item) => (
           <div
             key={item.id}
-            className="
-              bg-[#744BFF]
-              rounded-3xl
-              flex
-              flex-col
-              items-center
-              p-2
-            "
+            className="bg-[#744BFF] rounded-3xl flex flex-col overflow-hidden"
           >
-            {/* Company Image */}
-            <img
-              src={item.image}
-              alt="Company logo"
-              className="w-full rounded-2xl object-contain p-4"
-            />
+            {/* Top Image */}
+            <div className="w-full p-4 sm:p-5">
+              <img
+                src={item.image}
+                alt="Company"
+                className="w-full h-auto object-contain"
+              />
+            </div>
 
-            <div className="w-full flex items-center justify-between px-4 pb-4">
-              <img className="h-12 sm:h-14 md:h-16" src={item.image2} alt="" />
-              <FaCirclePlay className="text-white text-2xl sm:text-3xl" />
+            {/* Bottom */}
+            <div className="flex items-center justify-between px-5 pb-5">
+              <img
+                src={item.image2}
+                alt="Company Logo"
+                className="h-10 sm:h-12 md:h-14 lg:h-16 object-contain"
+              />
+
+              <FaCirclePlay
+                className="text-white text-2xl sm:text-3xl md:text-4xl cursor-pointer hover:scale-110 transition duration-300"
+              />
             </div>
           </div>
         ))}
       </div>
 
-    </div>
+    </section>
   );
 };
 

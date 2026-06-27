@@ -1,7 +1,6 @@
-import React from 'react'
+
 
 const SairaPerfectHiringPartner = () => {
-
   const features = [
     {
       title: "Automate interviews",
@@ -40,26 +39,50 @@ const SairaPerfectHiringPartner = () => {
       bgColor: "bg-pink-50"
     }
   ]
-
   return (
-    <div className='flex flex-col items-center justify-center py-10'>
-      
-      <h1 className='font-ivy-presto-headline1 text-6xl font-semibold pb-8 tracking-tight text-center'>
-        Why Saira is your perfect hiring partner
-      </h1>
+    <section className="w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20">
 
-      <div className='grid grid-cols-2 gap-10 mt-10 max-w-6xl'>
-        {features.map((item, index) => (
-          <div className={`${item.bgColor} p-10 rounded-xl`} key={index}>
-            <h1 className='text-xl font-semibold pb-2'>{item.title}</h1>
-            <p className='pb-4'>{item.desc}</p>
-            {item.img && <img src={item.img} alt="" />}
-          </div>
-        ))}
+      <div className="max-w-7xl mx-auto flex flex-col items-center">
+
+        {/* Heading */}
+        <h1 className="text-center font-ivy-presto-headline1 font-semibold tracking-tight leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-10">
+          Why Saira is your perfect hiring partner
+        </h1>
+
+        {/* Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8 w-full">
+
+          {features.map((item, index) => (
+            <div
+              key={index}
+              className={`${item.bgColor} rounded-2xl p-6 sm:p-8 lg:p-10 flex flex-col justify-between`}
+            >
+              <div>
+                <h2 className="text-xl sm:text-2xl font-semibold mb-3">
+                  {item.title}
+                </h2>
+
+                <p className="text-gray-700 text-base leading-relaxed mb-6">
+                  {item.desc}
+                </p>
+              </div>
+
+              {item.img && (
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  className="w-full h-auto object-contain rounded-xl"
+                />
+              )}
+            </div>
+          ))}
+
+        </div>
+
       </div>
 
-    </div>
-  )
-}
+    </section>
+  );
+};
 
-export default SairaPerfectHiringPartner
+export default SairaPerfectHiringPartner;

@@ -3,8 +3,7 @@ import ButtonHAI from "./ButtonHAI";
 
 const HAIHomepage = () => {
   return (
-    <div className="w-full flex flex-col items-center px-4 sm:px-6 md:px-10 lg:px-20">
-
+<div className="w-full flex flex-col items-center px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20">
       {/* Background wrapper */}
       <div
         className="
@@ -12,9 +11,9 @@ const HAIHomepage = () => {
           flex flex-col items-center
           bg-[url('/home-mob-bg.png')] sm:bg-[url('/home-bg.png')]
           bg-cover bg-center bg-no-repeat
-          pt-24 sm:pt-32 lg:pt-40
-          pb-20 sm:pb-32
-        "
+          pt-20 sm:pt-24 md:pt-28 lg:pt-36 xl:pt-40
+          pb-16 sm:pb-24 lg:pb-32
+          "
       >
         {/* Badge */}
         <div
@@ -31,42 +30,36 @@ const HAIHomepage = () => {
               flex items-center justify-center gap-2
               rounded-[85px] bg-white
               border-y-2 border-[#CCBEFF]
-              px-6 py-3
+              px-4 sm:px-6 py-2.5 sm:py-3
               font-inter font-semibold
-              text-sm sm:text-base md:text-lg
+              text-xs sm:text-sm md:text-base lg:text-lg
             "
           >
-            <img src="/spark.png" alt="spark-icon" className="h-5 w-5 md:h-6 md:w-6" />
+            <img src="/spark.png" alt="spark-icon" className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6"/>
             <h3>The AI Workforce Company</h3>
           </div>
         </div>
 
         {/* Heading */}
         <h1
-          className="
-            text-center font-ivy-presto-headline font-normal tracking-tighter
-            text-[32px] leading-[40px]
-            sm:text-[56px] sm:leading-[60px]
-            md:text-[62px] md:leading-[78px]
-            lg:text-[80px] lg:leading-[86px]
-            mb-6
-          "
-        >
+         className="text-center font-ivy-presto-headline
+              font-normal tracking-tight  text-3xl sm:text-5xl md:text-6xl lg:text-7xl
+              xl:text-8xl leading-tight mb-6 max-w-6xl px-2 ">
           Introducing Saira <br />
           World’s Smartest AI Recruiter
         </h1>
 
         {/* CTA Button */}
-        <div className="mb-10">
+        <div className="mb-8 sm:mb-10">
           <ButtonHAI />
         </div>
 
         {/* Hero Image */}
-        <div className="w-full flex justify-center px-4 sm:px-8">
+        <div className="w-full flex justify-center px-2 sm:px-6 lg:px-8">
           <img
             src="/home-hero-banner.png"
             alt="Hero"
-            className="w-full max-w-[1300px] object-contain"
+            className="w-full max-w-7xl h-auto object-contain"
           />
         </div>
       </div>

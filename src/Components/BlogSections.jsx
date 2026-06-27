@@ -5,7 +5,7 @@ const BlogSections = () => {
     title:
       "Sourcebae vs SuperAnnotate (2026): AI Training Experts & Data Annotation Compared",
     desc:
-      "The race to build smarter AI models is no longer just about algorithms it’s about the humans behind the data.",
+      "The race to build smarter AI models is no longer just about algorithms — it’s about the humans behind the data.",
     image:
       "https://sourcebae.com/blog/wp-content/uploads/2026/03/Add-a-heading-77.png",
     categories: ["All", "Comparison pages"],
@@ -46,79 +46,89 @@ const BlogSections = () => {
   ];
 
   return (
-    <section className="max-w-6xl mx-auto px-4 pb-10">
-      
-      {/* Grid Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <section className="max-w-6xl mx-auto px-4 py-10">
 
-        {/* LEFT - MAIN BLOG */}
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10">
+
+        {/* LEFT MAIN POST */}
         <div className="lg:col-span-2">
-          <div className="bg-white rounded-lg overflow-hidden">
+
+          <div className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition cursor-pointer">
 
             {/* Image */}
             <img
               src={mainPost.image}
-              alt=""
-              className="w-full h-56 sm:h-72 object-cover rounded-md"
+              alt={mainPost.title}
+              className="w-full h-60 sm:h-72 object-cover"
             />
 
-            {/* Categories */}
-            <div className="flex flex-wrap gap-2 mt-4">
-              {mainPost.categories.map((cat, i) => (
-                <span
-                  key={i}
-                  className="text-xs border px-3 py-1 rounded-full text-gray-600"
-                >
-                  {cat}
-                </span>
-              ))}
+            <div className="p-4 sm:p-6">
+
+              {/* Categories */}
+              <div className="flex flex-wrap gap-2">
+                {mainPost.categories.map((cat, i) => (
+                  <span
+                    key={i}
+                    className="text-xs border px-3 py-1 rounded-full text-gray-600 bg-gray-50"
+                  >
+                    {cat}
+                  </span>
+                ))}
+              </div>
+
+              {/* Title */}
+              <h2 className="mt-4 text-lg sm:text-2xl font-bold text-gray-900 leading-snug hover:text-blue-600 transition">
+                {mainPost.title}
+              </h2>
+
+              {/* Description */}
+              <p className="mt-3 text-gray-600 text-sm sm:text-base leading-relaxed">
+                {mainPost.desc}
+              </p>
+
+              {/* Meta */}
+              <div className="flex items-center gap-3 mt-4 text-xs sm:text-sm text-gray-500 flex-wrap">
+
+                <img
+                  src="https://secure.gravatar.com/avatar/?d=mp"
+                  alt="author"
+                  className="w-8 h-8 rounded-full"
+                />
+
+                <span>{mainPost.author}</span>
+                <span>• {mainPost.date}</span>
+                <span>• {mainPost.readTime}</span>
+
+              </div>
+
             </div>
-
-            {/* Title */}
-            <h2 className="mt-4 text-xl sm:text-2xl font-bold text-gray-900">
-              {mainPost.title}
-            </h2>
-
-            {/* Description */}
-            <p className="mt-3 text-gray-600 text-sm sm:text-base">
-              {mainPost.desc}
-            </p>
-
-            {/* Author Info */}
-            <div className="flex items-center gap-3 mt-4 text-sm text-gray-500">
-              <img
-                src="https://secure.gravatar.com/avatar/?d=mp"
-                alt=""
-                className="w-8 h-8 rounded-full"
-              />
-              <span>{mainPost.author}</span>
-              <span>• {mainPost.date}</span>
-              <span>• {mainPost.readTime}</span>
-            </div>
-
           </div>
+
         </div>
 
-        {/* RIGHT - SIDEBAR */}
+        {/* RIGHT SIDEBAR */}
         <div>
+
           <h3 className="text-lg font-semibold mb-4">Latest Blog</h3>
 
-          <div className="space-y-6">
+          <div className="space-y-5">
+
             {sidePosts.map((post, index) => (
               <div
                 key={index}
-                className="flex gap-4 border-b pb-4 last:border-none"
+                className="flex gap-4 pb-4 border-b last:border-none cursor-pointer hover:bg-gray-50 rounded-lg transition p-2"
               >
+
                 {/* Image */}
                 <img
                   src={post.image}
-                  alt=""
-                  className="w-24 h-24 object-cover rounded-md"
+                  alt={post.title}
+                  className="w-20 h-20 sm:w-24 sm:h-24 object-cover rounded-md"
                 />
 
                 {/* Content */}
                 <div className="flex flex-col justify-between">
-                  
+
                   {/* Categories */}
                   <div className="flex flex-wrap gap-1 mb-1">
                     {post.categories.map((cat, i) => (
@@ -132,23 +142,26 @@ const BlogSections = () => {
                   </div>
 
                   {/* Title */}
-                  <h4 className="text-sm font-semibold text-gray-800 line-clamp-2">
+                  <h4 className="text-sm font-semibold text-gray-800 line-clamp-2 hover:text-blue-600 transition">
                     {post.title}
                   </h4>
 
                   {/* Meta */}
-                  <div className="text-xs text-gray-500 mt-1">
+                  <div className="text-[11px] sm:text-xs text-gray-500 mt-1">
                     {post.author} • {post.date} • {post.readTime}
                   </div>
 
                 </div>
+
               </div>
             ))}
+
           </div>
 
         </div>
 
       </div>
+
     </section>
   );
 };

@@ -36,20 +36,19 @@ const NavbaarPH = () => {
   }, []);
 
   return (
-    <header className="w-full bg-white shadow">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        
+    <header className="w-full bg-white shadow sticky top-0 z-50">
+<div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12 py-4 flex items-center justify-between">        
         {/* Logo */}
         <NavLink to="/" onClick={closeAll}>
           <img
-            className="h-10 md:h-12 cursor-pointer"
+            className="h-8 sm:h-10 md:h-12 w-auto cursor-pointer"
             src="/projectPH.png"
             alt="logo"
           />
         </NavLink>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8 text-[17px] font-medium text-gray-800">
+        <nav className="hidden lg:flex items-center gap-6 xl:gap-8 text-base lg:text-[17px] font-medium text-gray-800">
 
           <NavLink to="/humans.ai" className="hover:text-purple-600">
             Home
@@ -83,7 +82,7 @@ const NavbaarPH = () => {
             </button>
 
             {openMenu === "resources" && (
-              <div className="absolute top-10 left-0 bg-white shadow-md rounded-lg w-44 p-2 z-50 border">
+              <div className="absolute top-10 left-0 w-48 bg-white shadow-lg rounded-xl border p-2 z-50" >
                 
                 <NavLink
                   to="/watch-demo"
@@ -115,13 +114,13 @@ const NavbaarPH = () => {
         </nav>
 
         {/* Button */}
-        <div className="hidden md:block">
+        <div className="hidden lg:block">
           <ButtonHAI />
         </div>
 
         {/* Mobile Button */}
         <button
-          className="md:hidden"
+          className="lg:hidden"
           onClick={() => setMobileOpen(!mobileOpen)}
         >
           {mobileOpen ? <X size={26} /> : <Menu size={26} />}
@@ -132,29 +131,27 @@ const NavbaarPH = () => {
       {mobileOpen && (
         <div
           ref={mobileRef}
-          className="md:hidden bg-white border-t px-6 py-4 flex flex-col gap-4"
-        >
-          <NavLink to="/humans.ai" onClick={closeAll}>
+          className="lg:hidden bg-white border-t shadow-lg px-5 py-5 flex flex-col gap-4"        >
+          <NavLink to="/humans.ai" onClick={closeAll} className="text-base hover:text-purple-600 transition">
             Home
           </NavLink>
 
-          <NavLink to="/product/saira" onClick={closeAll}>
+          <NavLink to="/product/saira" onClick={closeAll} className="text-base hover:text-purple-600 transition">
             Saira
           </NavLink>
 
-          <NavLink to="/pricing" onClick={closeAll}>
+          <NavLink to="/pricing" onClick={closeAll} className="text-base hover:text-purple-600 transition">
             Pricing
           </NavLink>
 
-          <NavLink to="/partnership" onClick={closeAll}>
+          <NavLink to="/partnership" onClick={closeAll} className="text-base hover:text-purple-600 transition">
             Partner
           </NavLink>
 
           {/* Mobile Resources */}
           <button
             onClick={() => toggleMenu("resources")}
-            className="flex justify-between items-center"
-          >
+            className="flex justify-between items-center text-base hover:text-purple-600 transition"          >
             Resources
             <ChevronDown
               size={18}

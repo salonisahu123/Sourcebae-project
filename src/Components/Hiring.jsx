@@ -6,8 +6,9 @@ const Hiring = () => {
     <div
       className="
         relative
-        min-h-[70vh]
-        py-10 px-4 sm:px-10 lg:px-36
+        min-h-[60vh] lg:min-h-[70vh]
+        py-10 sm:py-14 lg:py-16
+        px-4 sm:px-8 md:px-10 lg:px-20 xl:px-32
         flex flex-col items-center justify-center
         overflow-hidden
         border-b-1 border-gray-200
@@ -17,7 +18,7 @@ const Hiring = () => {
       <div
         className="
           relative z-10
-          w-full h-90
+          w-full min-h-[420px] sm:min-h-[480px] lg:min-h-[520px]
           bg-[url('/cta.png')] bg-cover bg-center bg-no-repeat
           rounded-3xl border border-gray-200
           flex flex-col items-center justify-center text-center
@@ -61,7 +62,7 @@ const Hiring = () => {
         {/* TEXT */}
         <h1
           className="
-            text-2xl sm:text-3xl md:text-4xl xl:text-5xl
+            text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl
             font-semibold leading-tight
             mb-8 z-10
           "
@@ -72,13 +73,13 @@ const Hiring = () => {
         </h1>
 
         {/* BUTTONS */}
-        <div className="flex flex-col sm:flex-row gap-4 z-10">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full z-10">
           <Button>Book a Consulting Call</Button>
 
           <a href="/developer/register">
           <button
             className="
-              w-[220px] sm:w-[250px]
+              w-full sm:w-[250px] max-w-[250px]
               py-3 px-6 text-base sm:text-lg
               bg-gradient-to-r from-black to-gray-600
               text-white rounded-lg

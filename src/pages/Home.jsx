@@ -16,7 +16,7 @@ import HomeFooter from '../Components/HomeFooter'
 
 const Home = () => {
   return (
-        <div className='h-screen w-full '>
+        <div className=''>
         <Navbaar/>
         <Textdiv/>
         <TeamComponent/>

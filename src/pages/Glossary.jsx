@@ -11,8 +11,8 @@ const Glossary = () => {
       <NavbaarPH/>
       <RecruitmentGlossary/>
       <GlossaryList/>
-          <ScaleGrowthSection/>
-    <HomansAIFooter />
+      <ScaleGrowthSection/>
+      <HomansAIFooter />
   
     </div>
   )

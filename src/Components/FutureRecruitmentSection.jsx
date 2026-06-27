@@ -10,14 +10,15 @@ const stats = [
 const FutureRecruitmentSection = () => {
   return (
     <section
-      className="w-full px-4 py-20 md:px-8 lg:px-16 lg:py-40 flex items-center justify-center"
+      className="w-full px-4 py-20 md:px-8 lg:px-16 lg:py-40 flex items-center justify-center bg-cover bg-center relative"
       style={{
-        backgroundImage: "url('/public/future-bg.png')",
-        // backgroundSize: "cover",
-        // backgroundPosition: "center",
+        backgroundImage: "url('/future-bg.png')",
       }}
     >
-      <div className="max-w-6xl w-full ">
+      {/* overlay for readability */}
+      <div className="absolute inset-0 bg-black/40" />
+
+      <div className="max-w-6xl w-full relative z-10">
 
         {/* Top Content */}
         <div className="flex flex-col lg:flex-row gap-6 lg:gap-16 mb-16 items-center lg:items-start">
@@ -36,7 +37,7 @@ const FutureRecruitmentSection = () => {
               can focus on building relationships and making the right decisions.
             </p>
 
-            <button className="flex items-center justify-center gap-2 w-[221px] h-[50px] border border-white rounded-lg text-white font-semibold hover:bg-white hover:text-black transition">
+            <button className="w-[221px] h-[50px] border border-white rounded-lg text-white font-semibold hover:bg-white hover:text-black transition">
               See how it works
             </button>
           </div>

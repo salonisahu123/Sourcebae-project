@@ -323,67 +323,69 @@ const BlogSection = () => {
     startIndex + POSTS_PER_PAGE
   );
 
-  return (
-    <section className="w-full px-4 md:px-10 lg:px-55 py-30">
-      
-      {/* GRID */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        {selectedPosts.map((post, index) => (
-          <div
-            key={index}
-            className="rounded-2xl shadow-md hover:shadow-xl transition duration-300 bg-white overflow-hidden"
-          >
-            {/* IMAGE */}
-            <div className="relative">
-              <img
-                src={post.image}
-                alt={post.title}
-                className="w-full h-[180px] object-cover"
-              />
-              <span className="absolute top-3 left-3 bg-black/70 text-white text-xs px-3 py-1 rounded-full">
-                {post.category}
-              </span>
-            </div>
+return (
+  <section className="w-full px-4 sm:px-6 md:px-10 lg:px-16 xl:px-24 py-12 md:py-16">
 
-            {/* CONTENT */}
-            <div className="p-5 flex flex-col gap-3">
-              <h3 className="text-lg font-semibold text-gray-900 leading-snug">
-                {post.title}
-              </h3>
+    {/* Grid */}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      {selectedPosts.map((post, index) => (
+        <div
+          key={index}
+          className="overflow-hidden rounded-2xl bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+        >
+          {/* Image */}
+          <div className="relative overflow-hidden">
+            <img
+              src={post.image}
+              alt={post.title}
+              className="h-52 w-full object-cover transition-transform duration-300 hover:scale-105"
+            />
 
-              <a
-                href={post.link}
-                className="text-sm text-violet-600 font-medium hover:underline"
-              >
-                Read More →
-              </a>
-
-              <span className="text-xs text-gray-500 border-t border-gray-200 pt-3">
-                {post.date}
-              </span>
-            </div>
+            <span className="absolute left-4 top-4 rounded-full bg-black/80 px-3 py-1 text-xs font-medium text-white">
+              {post.category}
+            </span>
           </div>
-        ))}
-      </div>
 
-      {/* PAGINATION */}
-      <div className="flex justify-center mt-10 gap-2 flex-wrap">
-        {Array.from({ length: totalPages }, (_, i) => i + 1).map((num) => (
-          <button
-            key={num}
-            onClick={() => setCurrentPage(num)}
-            className={`px-4 py-2 rounded-md border transition ${
-              currentPage === num
-                ? "bg-black text-white"
-                : "bg-white text-gray-700 hover:bg-gray-100"
-            }`}
-          >
-            {num}
-          </button>
-        ))}
-      </div>
-    </section>
-  );
+          {/* Content */}
+          <div className="flex flex-col gap-4 p-5">
+            <h3 className="line-clamp-2 text-lg font-semibold leading-7 text-gray-900">
+              {post.title}
+            </h3>
+
+            <a
+              href={post.link}
+              className="w-fit text-sm font-semibold text-violet-600 transition hover:text-violet-800 hover:underline"
+            >
+              Read More →
+            </a>
+
+            <span className="border-t border-gray-200 pt-3 text-xs text-gray-500">
+              {post.date}
+            </span>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    {/* Pagination */}
+    <div className="mt-10 flex flex-wrap justify-center gap-2 sm:gap-3">
+      {Array.from({ length: totalPages }, (_, i) => i + 1).map((num) => (
+        <button
+          key={num}
+          onClick={() => setCurrentPage(num)}
+          className={`min-w-[42px] rounded-lg border px-4 py-2 text-sm font-medium transition ${
+            currentPage === num
+              ? "border-black bg-black text-white"
+              : "border-gray-300 bg-white text-gray-700 hover:bg-gray-100"
+          }`}
+        >
+          {num}
+        </button>
+      ))}
+    </div>
+
+  </section>
+);
 };
 
 export default BlogSection;

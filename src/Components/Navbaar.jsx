@@ -45,20 +45,19 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className="w-full border-b border-gray-200 ">
-      <div className="w-full px-96 py-6 flex items-center justify-between ">
+    <header className="w-full border-b border-gray-200 bg-white sticky top-0 z-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12 py-5 flex items-center justify-between">
         
         {/* Logo */}
         <NavLink to="/" onClick={closeAll}>
           <img
             src="/Sourcebae-logo.png"
             alt="Sourcebae Logo"
-            className="h-10 md:h-15"
-          />
+            className="h-8 sm:h-10 md:h-12 w-auto"/>
         </NavLink>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8 text-[19px] font-medium text-gray-900">
+        <nav className="hidden lg:flex items-center gap-5 lg:gap-7 xl:gap-8 text-base lg:text-lg font-medium text-gray-900">
           
           {/* Products */}
           <div className="relative" ref={productsRef}>
@@ -70,7 +69,7 @@ const Navbar = () => {
             </button>
 
             {openMenu === "products" && (
-              <div className="absolute top-12 left-0 bg-white shadow-lg rounded-b-xl w-64 p-2 z-50 border-t-2 [border-image:linear-gradient(to_right,#E07FC3,#C45ED1,#a855f7)_1]">
+              <div className="absolute top-12 left-0 bg-white shadow-lg rounded-b-xl w-56 lg:w-64 p-2 z-50 border-t-2 [border-image:linear-gradient(to_right,#E07FC3,#C45ED1,#a855f7)_1]">
                 <NavLink
                   to="/humans.ai"
                   onClick={closeAll}
@@ -133,13 +132,13 @@ const Navbar = () => {
                 >
                   Browse remote jobs
                 </NavLink>
-                <NavLink
+                {/* <NavLink
                   to="/register"
                   onClick={closeAll}
                   className="block px-4 py-2 hover:bg-gray-100 rounded"
                 >
                   Get hired
-                </NavLink>
+                </NavLink> */}
               </div>
             )}
           </div>
@@ -160,7 +159,7 @@ const Navbar = () => {
         {/* Mobile Button */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="md:hidden"
+          className="lg:hidden"
         >
           {mobileOpen ? <X size={26} /> : <Menu size={26} />}
         </button>
@@ -170,8 +169,7 @@ const Navbar = () => {
       {mobileOpen && (
         <div
           ref={mobileRef}
-          className="md:hidden bg-white border-t px-4 py-4 space-y-4"
-        >
+          className="lg:hidden bg-white border-t shadow-lg px-5 py-5 space-y-4">
           <button
             onClick={() => toggleMenu("products")}
             className="flex items-center justify-between w-full text-lg"
@@ -181,7 +179,7 @@ const Navbar = () => {
 
           {openMenu === "products" && (
             <NavLink
-              to="/humans-ai"
+              to="/humans.ai"
               onClick={closeAll}
               className="block pl-4 py-2 text-gray-700"
             >
@@ -211,14 +209,14 @@ const Navbar = () => {
             </>
           )}
 
-          <NavLink to="/login" onClick={closeAll} className="block text-lg">
+          <NavLink to="/login" onClick={closeAll} className="hover:text-purple-600 transition">
             Login
           </NavLink>
 
           <NavLink
-            to="/hire-talent"
+            to="/explore-expert-talent"
             onClick={closeAll}
-            className="block text-center bg-black text-white py-2 rounded-full"
+            className="bg-black text-white px-4 lg:px-5 py-2 rounded-full hover:bg-gray-800 transition"
           >
             Hire Talent
           </NavLink>

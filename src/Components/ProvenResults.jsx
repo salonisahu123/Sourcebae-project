@@ -20,52 +20,55 @@ const results = [
 
 const ProvenResults = () => {
   return (
-    <section className="w-full my-10 md:my-[70px] lg:my-[100px] px-4 md:px-8 lg:px-16">
-      
-      <div className="px-40">
-      {/* HEADING */}
-      <h2 className="text-center font-bold text-[26px] leading-[32px] text-[#111111]">
-        Proven results with our AI Recruiter Platform
-      </h2>
+    <section className="w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
 
-      {/* CARDS */}
-      <div className="mt-8 md:mt-12 grid grid-cols-1 md:grid-cols-3 gap-2.5 md:gap-5">
-        
-        {results.map((item, index) => (
-          <div
-            key={index}
-            className="flex items-center md:flex-col lg:flex-row gap-3 md:gap-0 lg:gap-5 
-            p-4 md:p-[30px] rounded-[12px] md:rounded-[20px] border border-[#D8DADF]"
-            style={{
-              background:
-                "linear-gradient(180deg, #ffffff 0%, #f6f7fa 100%)",
-            }}
-          >
-            
-            {/* IMAGE */}
-            <div className="shrink-0">
-              <img
-                src={item.image}
-                alt={item.label}
-                className="w-[60px] h-[60px] md:w-[100px] md:h-[100px] object-contain"
-              />
+      <div className="max-w-7xl mx-auto">
+
+        {/* Heading */}
+        <div className="text-center">
+          <h2 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-[#111111] leading-tight">
+            Proven results with our AI Recruiter Platform
+          </h2>
+        </div>
+
+        {/* Cards */}
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+          {results.map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-col sm:flex-row xl:flex-col 2xl:flex-row items-center gap-6 p-6 rounded-2xl border border-[#D8DADF] bg-gradient-to-b from-white to-[#F6F7FA]"
+            >
+
+              {/* Image */}
+              <div className="flex-shrink-0">
+                <img
+                  src={item.image}
+                  alt={item.label}
+                  className="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 object-contain"
+                />
+              </div>
+
+              {/* Text */}
+              <div className="text-center sm:text-left xl:text-center 2xl:text-left">
+
+                <h3 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#111111] leading-none">
+                  {item.value}
+                </h3>
+
+                <p className="mt-2 text-base sm:text-lg font-semibold text-[#111111]">
+                  {item.label}
+                </p>
+
+              </div>
+
             </div>
+          ))}
 
-            {/* TEXT */}
-            <div className="flex flex-col">
-              <h3 className="text-[42px] md:text-[45px] lg:text-[58px] font-semibold leading-[52px] md:leading-[58px] lg:leading-[72px] text-[#111111] text-left md:text-center lg:text-left">
-                {item.value}
-              </h3>
-              <span className="text-[14px] md:text-[16px] font-semibold text-[#111111] text-left md:text-center lg:text-left">
-                {item.label}
-              </span>
-            </div>
-
-          </div>
-        ))}
+        </div>
 
       </div>
-      </div>
+
     </section>
   );
 };
