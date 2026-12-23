@@ -144,9 +144,9 @@ const Al = () => {
               Faster Hiring. Better Matches. Zero Guesswork.
             </h2>
 
-            <a href="/access-of-top-developers" className="mt-8 sm:mt-10 w-full sm:w-auto">
+            <div className="mt-8 sm:mt-10 w-full sm:w-fit">
               <Button>Start Hiring Now</Button>
-            </a>
+            </div>
 
           </div>
 

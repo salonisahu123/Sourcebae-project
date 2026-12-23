@@ -118,11 +118,11 @@ const SliderBlog = () => {
           <div
             className={`flex gap-6 ${transition ? "transition-transform duration-500" : ""}`}
             style={{
-              transform: `translateX(-${currentIndex * 420}px)`
+              transform: `translateX(-${currentIndex * 424}px)`
             }}
           >
             {slides.map((item, index) => (
-              <div key={index} className="min-w-[400px] bg-white rounded-xl shadow">
+              <div key={index} className="w-[280px] sm:w-[360px] md:w-[400px] shrink-0 bg-white rounded-xl shadow overflow-hidden">
                 <img src={item.image} className="w-full h-52 object-cover" />
                 <div className="p-5 flex flex-col gap-3">
                   <span className="text-sm text-blue-500">{item.category}</span>

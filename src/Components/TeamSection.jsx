@@ -2,14 +2,13 @@ import React, { useState } from "react";
 import { IoMdArrowRoundBack, IoMdArrowRoundForward } from "react-icons/io";
 
 const images = [
-    "/public/meet1.png",
-    "/public/meet2.jpeg",
-    "/public/meet3.jpeg",
-    "/public/meet4.jpeg",
-    "/public/meet5.jpeg",
-    "/public/meet6.svg",
-    "/public/meet7.svg",
-
+    "/meet1.png",
+    "/meet2.jpeg",
+    "/meet3.jpeg",
+    "/meet4.jpeg",
+    "/meet5.jpeg",
+    "/meet6.svg",
+    "/meet7.svg",
 ];
 
 const TeamSection = () => {
@@ -43,8 +42,10 @@ const TeamSection = () => {
 
         {/* Left Button */}
         <button
+          type="button"
+          aria-label="Previous team photo"
           onClick={prevSlide}
-          className="w-12 h-12 flex items-center justify-center rounded-full border hover:bg-gray-100"
+          className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 flex items-center justify-center rounded-full border hover:bg-gray-100"
         >
           <IoMdArrowRoundBack/>
 
@@ -61,8 +62,10 @@ const TeamSection = () => {
 
         {/* Right Button */}
         <button
+          type="button"
+          aria-label="Next team photo"
           onClick={nextSlide}
-          className="w-12 h-12 flex items-center justify-center rounded-full border hover:bg-gray-100"
+          className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 flex items-center justify-center rounded-full border hover:bg-gray-100"
         >
          <IoMdArrowRoundForward />
         </button>

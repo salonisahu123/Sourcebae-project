@@ -6,22 +6,14 @@ const NavbaarResources = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const mobileRef = useRef(null);
-  const resourcesRef = useRef(null);
-
 
   const closeAll = () => {
-    setOpenMenu(null);
     setMobileOpen(false);
   };
 
   useEffect(() => {
     const handleClickOutside = (e) => {
-      if (
-        mobileRef.current &&
-        !mobileRef.current.contains(e.target) &&
-        resourcesRef.current &&
-        !resourcesRef.current.contains(e.target)
-      ) {
+      if (mobileRef.current && !mobileRef.current.contains(e.target)) {
         closeAll();
       }
     };

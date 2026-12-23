@@ -11,11 +11,11 @@ const TeamComponent = () => {
       "
     >
       {/* top background image section */}
-      <div className="w-full bg-[url('/mobile-home-hero-bg.png')] bg-cover bg-bottom">
+      <div className="w-full bg-[url('/mobile-home-hero-bg..png')] bg-cover bg-bottom">
         <img
           src="/home-hero-black.png"
           alt="hero"
-          className="  object-cover"
+          className="w-full h-auto object-cover"
         />
       </div>
 

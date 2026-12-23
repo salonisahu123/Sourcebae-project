@@ -35,7 +35,7 @@ const GrowthSection = () => {
                   <li key={index} className="flex items-center gap-2">
                     
                     {/* Icon */}
-                    <div className="flex size-[20px] md:size-[26px] items-center justify-center rounded-full bg-gradient-to-br from-[#9f82ff] to-[#744bff]">
+                    <div className="flex size-[20px] md:size-[26px] shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#9f82ff] to-[#744bff]">
                       <span className="text-white text-sm">✔</span>
                     </div>
 
@@ -51,7 +51,7 @@ const GrowthSection = () => {
           </div>
 
           {/* Right Image */}
-          <div className="relative w-full md:w-[708px] xl:w-[627px]">
+          <div className="relative w-full max-w-[708px] xl:w-[627px]">
             
             <img
               src="https://media.homans.ai/production/images/image/webp/1749503075447.webp"
@@ -63,7 +63,7 @@ const GrowthSection = () => {
             <img
               src="https://media.homans.ai/production/images/image/webp/1749506562285.webp"
               alt="effect"
-              className="absolute -left-[62px] -top-[62px] w-[150px] md:w-[250px]"
+              className="pointer-events-none hidden sm:block absolute -left-[62px] -top-[62px] w-[150px] md:w-[250px]"
             />
           </div>
 

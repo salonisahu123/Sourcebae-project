@@ -70,7 +70,7 @@ const ClientsSourcebaeCart = () => {
     },
   ];
   return (
-    <div className="relative mx-auto w-full min-h-[380px] sm:min-h-[420px] md:min-h-[500px] lg:h-[60vh] px-4 sm:px-8 lg:px-16 xl:px-20 py-8 sm:py-10">
+    <div className="relative mx-auto w-full min-h-[380px] sm:min-h-[420px] md:min-h-[480px] px-4 sm:px-8 lg:px-16 xl:px-20 py-8 sm:py-10">
 
       {/* Left Arrow */}
       <div className="absolute left-2 xl:left-6 top-1/2 -translate-y-1/2 z-20 hidden lg:flex">
@@ -136,10 +136,10 @@ const ClientsSourcebaeCart = () => {
             spaceBetween: 24,
           },
         }}
-        className="h-full"
+        className="pb-12"
       >
         {clients.map((item) => (
-          <SwiperSlide key={item.id} className="p-2 sm:p-4 lg:p-5">
+          <SwiperSlide key={item.id} className="h-auto p-2 sm:p-4 lg:p-5">
             <div className="bg-[#f4f4f4] h-full flex flex-col justify-between rounded-xl p-5 sm:p-6 lg:p-7">
 
               <div>

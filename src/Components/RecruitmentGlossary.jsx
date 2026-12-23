@@ -7,7 +7,7 @@ const RecruitmentGlossary = () => {
   const [activeLetter, setActiveLetter] = useState("C");
 
   return (
-    <div className="flex w-full flex-col bg-[url('backgorund-111-1.webp')] bg-cover bg-center items-center justify-center px-4 pt-8 md:px-[30px] md:pt-[64px] lg:px-[80px]">
+    <div className="flex w-full flex-col bg-[url('/backgorund-111-1.webp')] bg-cover bg-center items-center justify-center px-4 pt-8 md:px-[30px] md:pt-[64px] lg:px-[80px]">
       
       {/* Heading */}
       <h1 className="mt-1 text-center text-[32px] font-bold text-[#120A2C] md:text-[52px] lg:text-[68px]">

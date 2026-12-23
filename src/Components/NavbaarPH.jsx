@@ -87,7 +87,7 @@ const NavbaarPH = () => {
                 <NavLink
                   to="/watch-demo"
                   onClick={closeAll}
-                  className="block px-3 py-2 rounded bg-[#FBF8FF] text-[#744CFF]"
+                  className="block px-3 py-2 rounded hover:bg-[#FBF8FF] hover:text-[#744CFF]"
                 >
                   Watch a demo
                 </NavLink>
@@ -115,7 +115,7 @@ const NavbaarPH = () => {
 
         {/* Button */}
         <div className="hidden lg:block">
-          <ButtonHAI />
+          <ButtonHAI compact />
         </div>
 
         {/* Mobile Button */}
@@ -176,7 +176,7 @@ const NavbaarPH = () => {
           )}
 
           <div className="pt-2">
-            <ButtonHAI />
+            <ButtonHAI compact wrapperClassName="w-full" />
           </div>
         </div>
       )}

@@ -27,7 +27,7 @@ const MissionSection = () => {
         {/* RIGHT IMAGE */}
         <div className="w-full">
           <img
-            src="teamImage.92c30cd2.png" // replace with your image
+            src="/teamImage.92c30cd2.png"
             alt="Team"
             className="w-full h-auto object-contain"
           />

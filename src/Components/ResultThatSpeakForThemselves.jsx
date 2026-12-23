@@ -34,41 +34,40 @@ const ResultThatSpeakForThemselves = () => {
   ];
 
   return (
-    <div className="relative w-full h-[630px] overflow-hidden">
+    <div className="relative w-full overflow-hidden">
       {/* TOP PINK GRADIENT */}
       <div
         className="
-          w-full min-h-screen
+          w-full
           bg-[url('/full-top-pink-gradiant.e0cc8a38.png')]
           bg-no-repeat bg-top bg-cover
           flex flex-col items-center
-          pt-2 sm:pt-5 lg:pt-10
+          py-12 sm:py-16 lg:py-20
           text-center
           px-4 sm:px-8
         "
       >
         {/* Badge */}
-        <div className="inline-flex gap-2 border border-gray-200 shadow-md px-6 sm:px-10 py-3 sm:py-4 rounded-xl font-semibold text-base sm:text-xl bg-white">
-          <PiStarFour className="text-[#6B00B0] text-xl sm:text-xl" />
+        <div className="inline-flex items-center gap-2 border border-gray-200 shadow-md px-6 sm:px-10 py-3 sm:py-4 rounded-xl font-semibold text-base sm:text-xl bg-white">
+          <PiStarFour className="text-[#6B00B0] text-xl shrink-0" />
           Numbers That Back Our Promises
         </div>
 
         {/* Heading */}
-        <h1 className="mt-6 text-xl sm:text-2xl lg:text-[vh] font-bold leading-tight">
+        <h1 className="mt-6 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
           Results That Speak for Themselves
         </h1>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-5 mt-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10 w-full max-w-7xl">
           {hiringStats.map((item, index) => (
             <div
               key={index}
               className={`
                 ${item.bg}
                 border rounded-3xl
-                py-8 sm:py-10 px-5 sm:px-8
-                w-full sm:w-[80%] md:w-[38vw]
-                max-w-[300px]
+                py-8 sm:py-10 px-6
+                w-full
                 text-left
               `}
             >
@@ -88,8 +87,8 @@ const ResultThatSpeakForThemselves = () => {
         </div>
 
         {/* Button */}
-        <a href="/access-of-top-developers">
-          <button className="mt-10 px-8 sm:px-10 py-4 sm:py-5 text-lg sm:text-xl font-semibold bg-black rounded-2xl text-white hover:opacity-90 transition">
+        <a href="/access-of-top-developers" className="mt-10">
+          <button className="px-8 sm:px-10 py-4 sm:py-5 text-lg sm:text-xl font-semibold bg-black rounded-2xl text-white hover:opacity-90 transition">
             Start your first hire with us
           </button>
         </a>
@@ -98,7 +97,7 @@ const ResultThatSpeakForThemselves = () => {
       {/* BOTTOM PINK GRADIENT */}
       <div
         className="
-          w-full h-10 sm:h-26
+          w-full h-10 sm:h-20
           bg-[url('/full-bottom-pink-gradiant.png')]
           bg-no-repeat bg-bottom bg-cover
         "

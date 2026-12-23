@@ -60,15 +60,23 @@ const WhatMarkSairaVideoCard = () => {
     <div className="relative w-full">
 
       {/* Left Arrow */}
-      <div className="absolute left-2 top-1/2 -translate-y-1/2 z-20">
-        <button className="swiper-button-prev-custom bg-[#6B00B0] text-white rounded-full p-3">
+      <div className="hidden sm:block absolute left-2 top-1/2 -translate-y-1/2 z-20">
+        <button
+          type="button"
+          aria-label="Previous slide"
+          className="swiper-button-prev-custom bg-[#6B00B0] hover:bg-[#570091] text-white rounded-full p-3 shadow-lg transition"
+        >
           <IoIosArrowBack size={22} />
         </button>
       </div>
 
       {/* Right Arrow */}
-      <div className="absolute right-2 top-1/2 -translate-y-1/2 z-20">
-        <button className="swiper-button-next-custom bg-[#6B00B0] text-white rounded-full p-3">
+      <div className="hidden sm:block absolute right-2 top-1/2 -translate-y-1/2 z-20">
+        <button
+          type="button"
+          aria-label="Next slide"
+          className="swiper-button-next-custom bg-[#6B00B0] hover:bg-[#570091] text-white rounded-full p-3 shadow-lg transition"
+        >
           <IoIosArrowForward size={22} />
         </button>
       </div>
@@ -95,10 +103,10 @@ const WhatMarkSairaVideoCard = () => {
           640: { slidesPerView: 2, spaceBetween: 12 },
           1024: { slidesPerView: 3, spaceBetween: 15 },
         }}
-        className="py-8"
+        className="pt-4 pb-12"
       >
         {clients.map((item) => (
-          <SwiperSlide key={item.id} className="flex justify-center">
+          <SwiperSlide key={item.id} className="h-auto flex justify-center pb-2">
             <WhatMarkSairaCard item={item} />
           </SwiperSlide>
         ))}

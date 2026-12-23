@@ -41,7 +41,7 @@ const posts = [
   },
   {
     title: "What Is an AI Hiring Agents and Why It Matters in 2026",
-    image: "imagepage1-6.png",
+    image: "/imagepage1-6.png",
     category: "AI Workforce",
     date: "January 30, 2026",
     link: "/",
@@ -290,21 +290,21 @@ const posts = [
   },
   {
     title:"Homans.ai vs Eightfold.ai Use cases comparison in 2026",
-    image: "/imagepage4-8.webp",
+    image: "/imagepage4-1.webp",
     category: "AI Workforce",
     date: "January 30, 2026",
     link: "/",
   },
   {
     title:"Homans.ai vs Eightfold.ai Pricing comparison",
-    image: "/imagepage4-9.webp",
+    image: "/imagepage4-2.webp",
     category: "AI Workforce",
     date: "January 30, 2026",
     link: "/",
   },
   {
     title:"Homans.ai vs Eightfold.ai Full Feature Comparison",
-    image: "/imagepage4-10.webp",
+    image: "/imagepage4-3.webp",
     category: "AI Workforce",
     date: "January 30, 2026",
     link: "/",

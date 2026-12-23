@@ -67,7 +67,7 @@ const WeHelp = () => {
             </p>
 
             <a
-              href="#"
+              href="/access-of-top-developers"
               className="flex items-center gap-2 text-lg font-medium text-blue-900 hover:gap-4 transition-all"
             >
               Know More

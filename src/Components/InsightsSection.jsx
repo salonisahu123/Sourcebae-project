@@ -4,7 +4,7 @@ const InsightsSection = () => {
   return (
     <section className="w-full ">
       
-      <div className="w-full  bg-[url('backgorund-111-1.webp')] bg-cover h-[300px]   mx-auto flex  flex-col justify-center text-center ">
+      <div className="w-full  bg-[url('/backgorund-111-1.webp')] bg-cover h-[300px]   mx-auto flex  flex-col justify-center text-center ">
         
         {/* Heading 1 */}
         <h2 className="text-[15px] md:text-[20px] lg:text-[35px] font-semibold text-[#626060]">

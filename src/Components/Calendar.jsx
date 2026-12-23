@@ -43,11 +43,11 @@ const Calendar = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-">
-      <div className="bg-white h-[700px]  rounded-2xl shadow-xl w-full max-w-4xl grid md:grid-cols-2">
+    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+      <div className="bg-white min-h-[600px] md:h-[700px] rounded-2xl shadow-xl w-full max-w-4xl grid md:grid-cols-2 overflow-hidden">
 
         {/* LEFT PANEL */}
-        <div className="p-6 border-r  flex flex-col justify-between">
+        <div className="p-6 border-b md:border-b-0 md:border-r border-gray-200 flex flex-col justify-between">
             <div>
           <h2 className="text-gray-700 font-medium">Navniet Siviyya</h2>
           <h1 className="text-2xl font-bold mt-2">30 Minute Meeting</h1>

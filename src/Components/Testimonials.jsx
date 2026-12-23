@@ -72,15 +72,15 @@ const scrollToIndex = (index) => {
           {testimonials.map((item, index) => (
             <div
               key={index}
-              className="snap-center shrink-0 no-scrollbar  w-[500px]"
+              className="snap-center shrink-0 no-scrollbar w-[85vw] sm:w-[420px] md:w-[500px]"
             >
               <div
-                className={`h-[280px] md:h-[380px] no-scrollbar p-4 md:p-6 rounded-xl md:rounded-2xl flex flex-col justify-between ${item.bg}`}
+                className={`min-h-[280px] md:min-h-[360px] h-full no-scrollbar p-5 md:p-6 rounded-xl md:rounded-2xl flex flex-col justify-between ${item.bg}`}
               >
              
                 <div>
                   <img
-                    src="quotes.svg"
+                    src="/quotes.svg"
                     alt="quote"
                     className="w-6 md:w-10"
                   />

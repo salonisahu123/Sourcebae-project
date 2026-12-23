@@ -1,7 +1,7 @@
 import React from "react";
 import { Menu } from "lucide-react";
 
-const NavbarTopTalent = () => {
+const NavbarTopTalent = ({ onMenuClick }) => {
   return (
     <div className="w-full flex justify-between items-center h-[64px] border-b border-[#E7E6EA] px-4 md:px-6 lg:px-12">
       
@@ -38,7 +38,7 @@ const NavbarTopTalent = () => {
           </div>
 
           {/* Menu Button */}
-          <button>
+          <button type="button" aria-label="Open menu" onClick={onMenuClick}>
             <Menu size={22} />
           </button>
 

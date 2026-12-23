@@ -253,9 +253,7 @@ const Textdiv = () => {
 
         {/* button */}
         <div className="mt-6 sm:mt-8 flex justify-center">
-          <a href="/access-of-top-developers">
           <Button>Book a Consulting Call</Button>
-          </a>
         </div>
 
         {/* ratings */}

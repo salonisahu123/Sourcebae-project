@@ -13,7 +13,7 @@ const CompaniesAreTalkingcard = () => {
       
       {/* Heading */}
       <div className="w-full text-center mb-10 sm:mb-12">
-        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-3xl xl:text-6xl font-semibold font-ivy-presto-headline1 leading-tight">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-semibold font-ivy-presto-headline1 leading-tight">
           See what other companies are talking
         </h1>
       </div>
@@ -23,14 +23,14 @@ const CompaniesAreTalkingcard = () => {
         {cartDetails.map((item) => (
           <div
             key={item.id}
-            className="bg-[#744BFF] rounded-3xl flex flex-col overflow-hidden"
+            className="bg-[#744BFF] rounded-3xl flex flex-col justify-between overflow-hidden shadow-md hover:shadow-xl transition"
           >
             {/* Top Image */}
             <div className="w-full p-4 sm:p-5">
               <img
                 src={item.image}
                 alt="Company"
-                className="w-full h-auto object-contain"
+                className="w-full h-auto object-contain rounded-2xl"
               />
             </div>
 
@@ -42,9 +42,13 @@ const CompaniesAreTalkingcard = () => {
                 className="h-10 sm:h-12 md:h-14 lg:h-16 object-contain"
               />
 
-              <FaCirclePlay
+              <button
+                type="button"
+                aria-label="Play testimonial video"
                 className="text-white text-2xl sm:text-3xl md:text-4xl cursor-pointer hover:scale-110 transition duration-300"
-              />
+              >
+                <FaCirclePlay />
+              </button>
             </div>
           </div>
         ))}

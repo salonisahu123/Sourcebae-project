@@ -12,7 +12,7 @@ const NewsletterBanner = () => {
         bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage:
-            "url('mobile-home-hero-bg..png')",
+            "url('/mobile-home-hero-bg..png')",
         }}
       >
         
@@ -37,7 +37,7 @@ const NewsletterBanner = () => {
             px-6 h-10 md:h-[48px] rounded-lg font-semibold 
             text-sm md:text-sm hover:bg-white transition">
             
-            Follow Sourcebae on <span className="text-blue-500">Linkdin</span>
+            Follow Sourcebae on <span className="text-blue-500">LinkedIn</span>
             
             <img
               src="https://cdn-icons-png.flaticon.com/512/174/174857.png"

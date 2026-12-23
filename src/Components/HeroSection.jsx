@@ -70,11 +70,11 @@ const HeroSection = () => {
         </div>
 
         {/* Image Section */}
-        <div className="relative  mt-17">
+        <div className="relative mt-10 md:mt-16">
           <img
-            src="AboutHeader.2c8dc9b1.png" // replace with your image
+            src="/AboutHeader.2c8dc9b1.png"
             alt="Hero"
-            className="w-full h-[500px] relative z-10"
+            className="w-full h-auto max-h-[500px] object-contain relative z-10"
           />
 
         

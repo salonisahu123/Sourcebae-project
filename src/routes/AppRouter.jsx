@@ -12,7 +12,6 @@ import WySourcebae from '../pages/WySourcebae'
 import HomansAI from '../Components/HomansAI'
 import HAIHomepage from '../Components/HAIHomepage'
 import BookADemoHAI from '../Components/BookADemoHAI'
-import AIHome from '../pages/AIHome'
 import AISaira from '../pages/AISaira'
 import AIPricing from '../pages/AIPricing'
 import AIPartner from '../pages/AIPartner'
@@ -59,7 +58,6 @@ const AppRouter = () => {
         
       <Route path='/product' element={<Products/>}/>
             <Route path='/humans.ai' element={<HomansAI/>}/>
-                  <Route path='/humans.ai' element={<AIHome/>}/>
                   <Route path='/terms-and-condition'  element={<TermsAndConditionsHOMEAI/>}/>
                   <Route path='/human.ai/privacy-policy' element={<PrivacyPolicyAI/>} />
 

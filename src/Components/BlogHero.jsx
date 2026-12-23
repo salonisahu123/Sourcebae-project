@@ -52,11 +52,11 @@ const BlogHero = () => {
     <input
       type="text"
       placeholder="Technology, Artificial Intelligence"
-      className="flex-1 bg-transparent outline-none text-sm sm:text-base"
+      className="flex-1 min-w-0 bg-transparent outline-none text-sm sm:text-base"
     />
 
     {/* Button */}
-    <button className="ml-3 bg-gray-200 text-gray-900 px-5 py-2 rounded-full hover:bg-gray-400 transition">
+    <button className="ml-3 shrink-0 bg-gray-200 text-gray-900 px-5 py-2 rounded-full hover:bg-gray-400 transition">
       Search
     </button>
 

@@ -1,16 +1,11 @@
-/* 
-
-
- @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 @theme {
   --font-Fontfamily: "Urbanist", sans-serif;
+  --font-urbanist: "Urbanist", sans-serif;
   --font-FontABC: "Inter", sans-serif;
-  --font-ivy-presto-headline1: "Ivy Presto Headline", serif;
-  --font-ivy-presto-headline: "ivyPrestoHeadline", "ivyPrestoHeadline Fallback";
+  --font-ivy-presto-headline1: "Ivy Presto Headline", "Playfair Display", Georgia, serif;
+  --font-ivy-presto-headline: "ivyPrestoHeadline", "Ivy Presto Headline", "Playfair Display", Georgia, serif;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -20,6 +15,4 @@
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
-} */
-
-@import "tailwindcss";
+}

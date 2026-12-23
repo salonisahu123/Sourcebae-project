@@ -5,13 +5,13 @@ import TrustedByLeadingTeams from './TrustedByLeadingTeams'
 import WhatMakesSairaDifferent from './WhatMakesSairaDifferent'
 import CompaniesAreTalkingcard from './CompaniesAreTalkingcard'
 import ATS from './ATS'
-import CandidateLovesSaira from './ CandidateLovesSaira'
+import CandidateLovesSaira from './CandidateLovesSaira'
 import FutureAIWorkforce from './FutureAIWorkforce'
 import HomansAIFooter from './HomansAIFooter'
 
 const HomansAI = () => {
   return (
-    <div className='h-screen w-full'>
+    <div className='min-h-screen w-full overflow-x-clip bg-white text-gray-900'>
       <NavbaarPH/>
       <HAIHomepage/>
       <TrustedByLeadingTeams/>

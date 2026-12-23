@@ -209,17 +209,19 @@ const Navbar = () => {
             </>
           )}
 
-          <NavLink to="/login" onClick={closeAll} className="hover:text-purple-600 transition">
-            Login
-          </NavLink>
+          <div className="pt-2 flex flex-col gap-3">
+            <NavLink to="/login" onClick={closeAll} className="block text-lg hover:text-purple-600 transition">
+              Login
+            </NavLink>
 
-          <NavLink
-            to="/explore-expert-talent"
-            onClick={closeAll}
-            className="bg-black text-white px-4 lg:px-5 py-2 rounded-full hover:bg-gray-800 transition"
-          >
-            Hire Talent
-          </NavLink>
+            <NavLink
+              to="/explore-expert-talent"
+              onClick={closeAll}
+              className="block w-full text-center bg-black text-white px-4 py-2.5 rounded-full hover:bg-gray-800 transition"
+            >
+              Hire Talent
+            </NavLink>
+          </div>
         </div>
       )}
     </header>

@@ -60,7 +60,7 @@ const  NavbaarPrivacyPolicyHomeAI= () => {
 
         {/* Button on Desktop */}
         <div className="hidden md:block">
-          <ButtonHAI />
+          <ButtonHAI compact />
         </div>
 
         {/* Mobile Hamburger */}

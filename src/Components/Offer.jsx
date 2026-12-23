@@ -10,7 +10,7 @@ const Offer = () => {
       title: "Hire Human Data Experts",
       description:
         "Boost your AI with Sourcebae's human data experts—trainers,\nengineers, and domain specialists enhancing accuracy, safety, and\nreal-world performance.",
-      image: "./public/Train&Tune.png",
+      image: "/Train&Tune.png",
       buttonText: "Know More",
     },
     {
@@ -18,7 +18,7 @@ const Offer = () => {
       title: "Train & Tune AI Models",
       description:
         "Improve AI models with high-quality labeled data and expert\ntuning for better real-world results.",
-      image: "./public/train&Tune2.png",
+      image: "/train&Tune2.png",
       buttonText: "Know More",
     },
   ];
@@ -43,9 +43,9 @@ const Offer = () => {
   {cardData.map((item) => (
     <div
       key={item.id}
-      className="w-full lg:w-1/2 bg-white border border-gray-300 rounded-2xl
+      className="w-full lg:w-1/2 bg-white border-2 border-gray-200 rounded-2xl
                  shadow-[0_0_20px_rgba(216,75,153,0.30)]
-                 p-6 sm:p-8 lg:p-10 flex flex-col hover:border-2 border-purple-800 "
+                 p-6 sm:p-8 lg:p-10 flex flex-col hover:border-purple-700 transition"
     >
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-5">

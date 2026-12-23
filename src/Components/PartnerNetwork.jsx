@@ -9,7 +9,7 @@ const PartnerNetwork = () => {
 
       <div className="max-w-[1400px] mx-auto 
                       flex flex-col-reverse lg:flex-row 
-                       items-center">
+                       items-center gap-10 lg:gap-14">
 
         {/* LEFT CONTENT */}
         <div className="w-full lg:w-1/2">
@@ -54,7 +54,7 @@ const PartnerNetwork = () => {
         {/* RIGHT IMAGE */}
         <div className="w-full lg:w-1/2 flex justify-center">
           <img
-            src="/public/vendor-image.png"
+            src="/vendor-image.png"
             alt="Partner Network"
             className="w-full max-w-[550px] md:max-w-[650px]
                        h-auto object-contain"

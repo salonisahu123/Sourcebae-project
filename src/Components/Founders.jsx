@@ -3,7 +3,7 @@ import React from "react";
 const Founders = () => {
   return (
     <section className="w-full py-12 md:py-16 ">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16 grid grid-cols-1 lg:grid-cols-2 items-center gap-10 rounded-3xl bg-blue-50">
+      <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-16 py-10 md:py-12 grid grid-cols-1 lg:grid-cols-2 items-center gap-10 rounded-3xl bg-blue-50">
         
         {/* Left Content */}
         <div>
@@ -32,7 +32,7 @@ const Founders = () => {
           
           {/* Image */}
           <img
-            src="/public/foundersImage-removebg-preview.png" // 👈 apna image path yaha daalo
+            src="/foundersImage-removebg-preview.png"
             alt="Founders"
             className="w-full max-w-md md:max-w-lg rounded-2xl relative z-10"
           />

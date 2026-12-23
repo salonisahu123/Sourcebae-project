@@ -55,7 +55,7 @@ const DeveloperRegister = () => {
               },
             ].map((item, index) => (
               <div key={index} className="flex gap-3 items-start">
-                <div className="w-6 h-6 ">
+                <div className="w-6 h-6 shrink-0">
                      {/* ✅ Icon */}
                     <img
                     src={item.icon}

@@ -23,14 +23,14 @@ const MeetSchedule = () => {
   });
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-50">
-      <div className="w-full max-w-5xl h-[700px] bg-white rounded-2xl shadow-lg overflow-hidden grid grid-cols-1 md:grid-cols-2">
+    <div className="min-h-screen flex items-center justify-center bg-gray-50 p-4">
+      <div className="w-full max-w-5xl min-h-[600px] md:h-[700px] bg-white rounded-2xl shadow-lg overflow-hidden grid grid-cols-1 md:grid-cols-2">
 
         {/* Left Side */}
-        <div className="p-8 border-r border-gray-400 flex flex-col justify-between">
+        <div className="p-6 sm:p-8 border-b md:border-b-0 md:border-r border-gray-200 flex flex-col justify-between">
           <div>
-            <div className="flex justify-center items-center gap-3 mb-5 border-b border-gray-400 pb-12">
-              <img className="w-50" src="./projectPH.png" alt="" />
+            <div className="flex justify-center items-center gap-3 mb-5 border-b border-gray-200 pb-8 sm:pb-12">
+              <img className="w-40 sm:w-48 h-auto" src="/projectPH.png" alt="Homans logo" />
             </div>
 
             <p className="text-gray-500 font-bold text-lg">Shivangi Jain</p>

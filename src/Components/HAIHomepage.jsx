@@ -3,16 +3,17 @@ import ButtonHAI from "./ButtonHAI";
 
 const HAIHomepage = () => {
   return (
-<div className="w-full flex flex-col items-center px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20">
+<div className="w-full flex flex-col items-center">
       {/* Background wrapper */}
       <div
         className="
           relative w-full
           flex flex-col items-center
-          bg-[url('/home-mob-bg.png')] sm:bg-[url('/home-bg.png')]
+          bg-[url('/home-mob-bg.png')]
           bg-cover bg-center bg-no-repeat
-          pt-20 sm:pt-24 md:pt-28 lg:pt-36 xl:pt-40
-          pb-16 sm:pb-24 lg:pb-32
+          px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20
+          pt-14 sm:pt-20 md:pt-24 lg:pt-28
+          pb-14 sm:pb-20 lg:pb-28
           "
       >
         {/* Badge */}

@@ -3,45 +3,45 @@ import React from "react";
 const WhatMakesUsDifferent = () => {
   const feature = [
     {
-      icon: "staffing-1.png",
+      icon: "/staffing-1.png",
       title: "Speed to Hire",
       desc: "Get qualified candidate matches within 48 hours.",
     },
     {
-      icon: "staffing-3.png",
+      icon: "/staffing-3.png",
       title: "Vetting & Quality",
       desc: "AI + expert screening ensures only top talent reaches you",
       alt: true,
     },
     {
-      icon: "Scanner.f42f71cf.png",
+      icon: "/Scanner.f42f71cf.png",
       title: "Role-Specific Screening",
       desc: "Tailored assessments based on your exact job requirements.",
     },
     {
-      icon: "staffing-4.png",
+      icon: "/staffing-4.png",
       title: "Pre-vetted Talent Pool",
       desc: "Access 75,000+ ready-to-hire, job-fit professionals.",
       alt: true,
     },
     {
-      icon: "staffing-2.png",
+      icon: "/staffing-2.png",
       title: "Transparent Pricing",
       desc: "Clear, no-surprise pricing with flexible hiring models.",
     },
     {
-      icon: "staffing-6.png",
+      icon: "/staffing-6.png",
       title: "Flexible Hiring Models",
       desc: "Hire full-time, part-time, contract, or remote—your choice.",
       alt: true,
     },
     {
-      icon: "verify-blue.7ef7d5d7.png",
+      icon: "/verify-blue.7ef7d5d7.png",
       title: "Quality Guarantee",
       desc: "Free replacement if the hire doesn’t meet expectations.",
     },
     {
-      icon: "person-orange.20c933a5.png",
+      icon: "/person-orange.20c933a5.png",
       title: "Human + AI Expertise",
       desc: "Smart automation backed by experienced hiring specialists.",
       alt: true,
@@ -139,7 +139,7 @@ const WhatMakesUsDifferent = () => {
 
         {/* Bottom Pink Effect */}
         <img
-          src="pink-bottom-effect.5211cc56.png"
+          src="/pink-bottom-effect.5211cc56.png"
           alt="Pink Background"
           className="
             absolute
